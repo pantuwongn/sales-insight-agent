@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from sales_insight import agent, obs
+from sales_insight import agent, generate, obs
 
 _SCENARIOS = Path(__file__).resolve().parent.parent / "data" / "scenarios.jsonl"
 
@@ -34,6 +34,23 @@ def _run_one(case: dict[str, Any]) -> dict[str, Any]:
         return {"id": case["id"], "ok": False, "error": f"{type(exc).__name__}: {exc}"}
 
 
+def _run_traffic(count: int, seed: int) -> int:
+    """A week of traffic in one go, reporting how it came out per scenario."""
+    runs = generate.plan(count, seed=seed)
+    tally: dict[str, list[int]] = {}
+    for position, case in enumerate(runs, start=1):
+        result = _run_one(case)
+        ok, raised = tally.setdefault(case["scenario_id"], [0, 0])
+        tally[case["scenario_id"]] = [ok + result["ok"], raised + (not result["ok"])]
+        if position % 25 == 0 or position == len(runs):
+            print(f"  {position}/{len(runs)}", file=sys.stderr)
+
+    print(f"\n{len(runs)} runs")
+    for name, (ok, raised) in sorted(tally.items()):
+        print(f"  {name:<30} ok={ok:<4} raised={raised}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="sales-insight", description="sales insight agent")
     parser.add_argument("--question", help="ask one question and exit")
@@ -45,6 +62,12 @@ def main(argv: list[str] | None = None) -> int:
         help="run a scenario file (default: data/scenarios.jsonl)",
     )
     parser.add_argument("--repeat", type=int, default=1, help="run the scenario file N times")
+    parser.add_argument(
+        "--traffic",
+        type=int,
+        help="run N runs drawn from the scenarios, worded and attributed at random",
+    )
+    parser.add_argument("--seed", type=int, default=0, help="makes --traffic reproducible")
     args = parser.parse_args(argv)
 
     traced = obs.setup_tracing()
@@ -63,6 +86,9 @@ def main(argv: list[str] | None = None) -> int:
             )
             print(json.dumps(result, ensure_ascii=False, indent=2))
             return 0 if result["ok"] else 1
+
+        if args.traffic:
+            return _run_traffic(args.traffic, args.seed)
 
         cases = _load_scenarios(Path(args.scenarios or _SCENARIOS))
         failed = 0

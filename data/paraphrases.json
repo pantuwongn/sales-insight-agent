@@ -1,0 +1,14 @@
+{
+  "july-revenue-total": ["What was our net revenue in July 2026?", "July 2026 net revenue please", "How much did we book in July 2026?", "Total revenue for 2026-07?"],
+  "august-revenue-total": ["What is net revenue so far in 2026-08?", "August 2026 revenue to date?", "How are we doing on revenue this month, 2026-08?"],
+  "july-region-split": ["Give me the July 2026 revenue breakdown by region", "Regional split for July 2026?", "How did each region do in 2026-07?"],
+  "august-region-split": ["What is the regional split for 2026-08?", "Revenue by region for August 2026", "Break down 2026-08 revenue by region"],
+  "apac-target-july": ["How is APAC tracking against target for July 2026?", "APAC attainment in 2026-07?", "Did APAC hit target in July 2026?"],
+  "emea-target-august": ["What is EMEA attainment against target in 2026-08?", "How is EMEA doing versus target this month, 2026-08?", "EMEA target attainment for August 2026"],
+  "amer-target-july": ["Did AMER hit its target in July 2026?", "AMER attainment for 2026-07?", "How close was AMER to target in July 2026?"],
+  "august-growth": ["How did 2026-08 revenue grow versus the previous month?", "Month on month growth for 2026-08?", "Is 2026-08 up or down versus the previous month?"],
+  "web-channel-july": ["What share of July 2026 orders came through the web channel?", "Web channel share in 2026-07?", "How much of July 2026 was web?"],
+  "partner-channel-august": ["How is the partner channel doing in 2026-08?", "Partner channel share for August 2026?", "2026-08 partner numbers please"],
+  "field-channel-july": ["What is the average order value for the field channel in July 2026?", "Field channel AOV in 2026-07?", "How big is the average field order in July 2026?"],
+  "apac-revenue-july": ["What was APAC net revenue in July 2026?", "APAC revenue for 2026-07?", "How much did APAC book in July 2026?"]
+}
