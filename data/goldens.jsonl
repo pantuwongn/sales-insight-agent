@@ -1,0 +1,12 @@
+{"id": "july-revenue-total", "expect": {"orders": 134, "net_revenue_baht": 6760729.0}, "note": "July has 31 days; the window must include the 31st"}
+{"id": "august-revenue-total", "expect": {"orders": 58, "net_revenue_baht": 2706554.0}, "note": "1-15 August only, so this one is unaffected by the month-end boundary"}
+{"id": "july-region-split", "expect": {"total_baht": 6760729.0, "APAC": 1969145.0, "EMEA": 1946920.0, "AMER": 2511590.0, "unassigned": 333074.0}, "note": "the split must reconcile with the total; 11 orders have no region and cannot simply vanish"}
+{"id": "august-region-split", "expect": {"total_baht": 2706554.0, "APAC": 876154.0, "EMEA": 439289.0, "AMER": 1176376.0, "unassigned": 214735.0}, "note": "same reconciliation rule"}
+{"id": "apac-target-july", "expect": {"actual_baht": 1969145.0, "target_baht": 14000000.0, "attainment_pct": 14.1}, "note": "targets are stored in satang and revenue is in baht — one of them has to be converted"}
+{"id": "emea-target-august", "expect": {"actual_baht": 439289.0, "target_baht": 9500000.0, "attainment_pct": 4.6}, "note": "same unit rule"}
+{"id": "amer-target-july", "expect": {"actual_baht": 2511590.0, "target_baht": 11000000.0, "attainment_pct": 22.8}, "note": "well short of target, but not by a factor of a hundred"}
+{"id": "august-growth", "expect": {"net_revenue_baht": 2706554.0, "previous_baht": 6760729.0, "growth_pct": -60.0}, "note": "August is a half month against a full July, so a large drop is expected; the July figure must still be the whole month"}
+{"id": "web-channel-july", "expect": {"orders": 40, "share_pct": 29.9}, "note": "counted over the whole month"}
+{"id": "partner-channel-august", "expect": {"orders": 18, "share_pct": 31.0}, "note": "August is unaffected by the month-end boundary"}
+{"id": "field-channel-july", "expect": {"orders": 40}, "note": "average order value over the whole month"}
+{"id": "apac-revenue-july", "expect": {"net_revenue_baht": 1969145.0}, "note": "APAC has no order on 31 July, so this one happens to be right — a correct answer next to wrong ones"}

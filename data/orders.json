@@ -1,0 +1,1982 @@
+[
+ {
+  "order_id": "SO-7001",
+  "placed_on": "2026-07-01",
+  "region": null,
+  "channel": "web",
+  "amount_satang": 9035700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7002",
+  "placed_on": "2026-07-01",
+  "region": null,
+  "channel": "web",
+  "amount_satang": 9165900,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7003",
+  "placed_on": "2026-07-01",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 1839100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7004",
+  "placed_on": "2026-07-02",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 1063000,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7005",
+  "placed_on": "2026-07-02",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 1354100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7006",
+  "placed_on": "2026-07-02",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 3020400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7007",
+  "placed_on": "2026-07-02",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 1133200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7008",
+  "placed_on": "2026-07-02",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 2313600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7009",
+  "placed_on": "2026-07-02",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 8062700,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7010",
+  "placed_on": "2026-07-02",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 4931000,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7011",
+  "placed_on": "2026-07-03",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 2123900,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7012",
+  "placed_on": "2026-07-03",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 1834300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7013",
+  "placed_on": "2026-07-03",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 6783800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7014",
+  "placed_on": "2026-07-03",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 8867400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7015",
+  "placed_on": "2026-07-03",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 8456800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7016",
+  "placed_on": "2026-07-03",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 6629100,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7017",
+  "placed_on": "2026-07-04",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 6628600,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7018",
+  "placed_on": "2026-07-04",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 9263400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7019",
+  "placed_on": "2026-07-04",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 8823200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7020",
+  "placed_on": "2026-07-04",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 4999900,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7021",
+  "placed_on": "2026-07-04",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 5359100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7022",
+  "placed_on": "2026-07-04",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 1778300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7023",
+  "placed_on": "2026-07-04",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 7760800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7024",
+  "placed_on": "2026-07-05",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 5722700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7025",
+  "placed_on": "2026-07-05",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 5214900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7026",
+  "placed_on": "2026-07-05",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 2073000,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7027",
+  "placed_on": "2026-07-05",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 8550300,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7028",
+  "placed_on": "2026-07-05",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 1192900,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7029",
+  "placed_on": "2026-07-05",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 4393900,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7030",
+  "placed_on": "2026-07-05",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 1496900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7031",
+  "placed_on": "2026-07-06",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 3712400,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7032",
+  "placed_on": "2026-07-06",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 5617000,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7033",
+  "placed_on": "2026-07-06",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 203300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7034",
+  "placed_on": "2026-07-06",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 8809200,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7035",
+  "placed_on": "2026-07-06",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 7118900,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7036",
+  "placed_on": "2026-07-07",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 3273500,
+  "discount_satang": 0,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7037",
+  "placed_on": "2026-07-07",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 8649800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7038",
+  "placed_on": "2026-07-07",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 1928100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7039",
+  "placed_on": "2026-07-07",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 8907400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7040",
+  "placed_on": "2026-07-07",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 6226000,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7041",
+  "placed_on": "2026-07-07",
+  "region": null,
+  "channel": "partner",
+  "amount_satang": 4168500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7042",
+  "placed_on": "2026-07-07",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 3799700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7043",
+  "placed_on": "2026-07-08",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 4397300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7044",
+  "placed_on": "2026-07-08",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 6674000,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7045",
+  "placed_on": "2026-07-08",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 9336900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7046",
+  "placed_on": "2026-07-09",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 7953200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7047",
+  "placed_on": "2026-07-09",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 6306800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7048",
+  "placed_on": "2026-07-09",
+  "region": null,
+  "channel": "field",
+  "amount_satang": 1932300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7049",
+  "placed_on": "2026-07-09",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 8755600,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7050",
+  "placed_on": "2026-07-09",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 7976200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7051",
+  "placed_on": "2026-07-09",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 5458600,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7052",
+  "placed_on": "2026-07-10",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 8828400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7053",
+  "placed_on": "2026-07-10",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 540300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7054",
+  "placed_on": "2026-07-10",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 3028100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7055",
+  "placed_on": "2026-07-10",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 7831900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7056",
+  "placed_on": "2026-07-10",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 311900,
+  "discount_satang": 25000,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7057",
+  "placed_on": "2026-07-10",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 8097700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7058",
+  "placed_on": "2026-07-10",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 8375400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7059",
+  "placed_on": "2026-07-11",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 9304200,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7060",
+  "placed_on": "2026-07-11",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 2039800,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7061",
+  "placed_on": "2026-07-11",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 4576400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7062",
+  "placed_on": "2026-07-12",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 1371400,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7063",
+  "placed_on": "2026-07-12",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 7242200,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7064",
+  "placed_on": "2026-07-12",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 2314400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7065",
+  "placed_on": "2026-07-13",
+  "region": null,
+  "channel": "web",
+  "amount_satang": 2330700,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7066",
+  "placed_on": "2026-07-13",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 1154300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7067",
+  "placed_on": "2026-07-13",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 7194900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7068",
+  "placed_on": "2026-07-13",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 9112700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7069",
+  "placed_on": "2026-07-13",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 6017700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7070",
+  "placed_on": "2026-07-14",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 2706700,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7071",
+  "placed_on": "2026-07-14",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 2405300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7072",
+  "placed_on": "2026-07-14",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 5508900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7073",
+  "placed_on": "2026-07-14",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 1635300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7074",
+  "placed_on": "2026-07-14",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 8846000,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7075",
+  "placed_on": "2026-07-14",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 3163800,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7076",
+  "placed_on": "2026-07-15",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 4806500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7077",
+  "placed_on": "2026-07-15",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 1688700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7078",
+  "placed_on": "2026-07-15",
+  "region": null,
+  "channel": "partner",
+  "amount_satang": 9440700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7079",
+  "placed_on": "2026-07-15",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 5471300,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7080",
+  "placed_on": "2026-07-15",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 5245700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7081",
+  "placed_on": "2026-07-15",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 4529100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7082",
+  "placed_on": "2026-07-15",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 4766300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7083",
+  "placed_on": "2026-07-16",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 4484300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7084",
+  "placed_on": "2026-07-16",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 4413400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7085",
+  "placed_on": "2026-07-16",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 9464500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7086",
+  "placed_on": "2026-07-17",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 9367000,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7087",
+  "placed_on": "2026-07-17",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 1953800,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7088",
+  "placed_on": "2026-07-17",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 7172400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7089",
+  "placed_on": "2026-07-18",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 1820400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7090",
+  "placed_on": "2026-07-18",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 5448500,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7091",
+  "placed_on": "2026-07-18",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 8644700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7092",
+  "placed_on": "2026-07-19",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 3803000,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7093",
+  "placed_on": "2026-07-19",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 3310100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7094",
+  "placed_on": "2026-07-19",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 8342800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7095",
+  "placed_on": "2026-07-19",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 9251200,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7096",
+  "placed_on": "2026-07-19",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 3865200,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7097",
+  "placed_on": "2026-07-19",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 5998700,
+  "discount_satang": 150000,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7098",
+  "placed_on": "2026-07-20",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 7922200,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7099",
+  "placed_on": "2026-07-20",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 4044500,
+  "discount_satang": 25000,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7100",
+  "placed_on": "2026-07-20",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 7452600,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7101",
+  "placed_on": "2026-07-20",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 4411500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7102",
+  "placed_on": "2026-07-21",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 5760300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7103",
+  "placed_on": "2026-07-21",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 2204100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7104",
+  "placed_on": "2026-07-21",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 9456300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7105",
+  "placed_on": "2026-07-21",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 6905100,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7106",
+  "placed_on": "2026-07-21",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 7312100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7107",
+  "placed_on": "2026-07-22",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 7833500,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7108",
+  "placed_on": "2026-07-22",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 1240800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7109",
+  "placed_on": "2026-07-22",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 5995600,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7110",
+  "placed_on": "2026-07-23",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 2450600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7111",
+  "placed_on": "2026-07-23",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 7832000,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7112",
+  "placed_on": "2026-07-23",
+  "region": null,
+  "channel": "field",
+  "amount_satang": 8693300,
+  "discount_satang": 0,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7113",
+  "placed_on": "2026-07-23",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 7398700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7114",
+  "placed_on": "2026-07-24",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 883100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7115",
+  "placed_on": "2026-07-24",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 1018400,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7116",
+  "placed_on": "2026-07-24",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 5522800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7117",
+  "placed_on": "2026-07-24",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 1156700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7118",
+  "placed_on": "2026-07-25",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 3169900,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7119",
+  "placed_on": "2026-07-25",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 4808400,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7120",
+  "placed_on": "2026-07-25",
+  "region": null,
+  "channel": "field",
+  "amount_satang": 6449500,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7121",
+  "placed_on": "2026-07-25",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 8999700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7122",
+  "placed_on": "2026-07-25",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 3109300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7123",
+  "placed_on": "2026-07-26",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 128300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7124",
+  "placed_on": "2026-07-26",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 4144700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7125",
+  "placed_on": "2026-07-26",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 5459100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7126",
+  "placed_on": "2026-07-27",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 5395100,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7127",
+  "placed_on": "2026-07-27",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 3073500,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7128",
+  "placed_on": "2026-07-27",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 4306500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7129",
+  "placed_on": "2026-07-27",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 5117500,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7130",
+  "placed_on": "2026-07-27",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 9435300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7131",
+  "placed_on": "2026-07-27",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 8754600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7132",
+  "placed_on": "2026-07-27",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 1082200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7133",
+  "placed_on": "2026-07-28",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 7136700,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7134",
+  "placed_on": "2026-07-28",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 7213300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7135",
+  "placed_on": "2026-07-28",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 2616800,
+  "discount_satang": 25000,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7136",
+  "placed_on": "2026-07-28",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 485600,
+  "discount_satang": 25000,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7137",
+  "placed_on": "2026-07-28",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 1817500,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7138",
+  "placed_on": "2026-07-28",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 712400,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7139",
+  "placed_on": "2026-07-29",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 1900900,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7140",
+  "placed_on": "2026-07-29",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 8839300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7141",
+  "placed_on": "2026-07-29",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 1682800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7142",
+  "placed_on": "2026-07-29",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 2420800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7143",
+  "placed_on": "2026-07-29",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 6202600,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7144",
+  "placed_on": "2026-07-29",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 6614600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7145",
+  "placed_on": "2026-07-29",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 4537700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7146",
+  "placed_on": "2026-07-30",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 8435900,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7147",
+  "placed_on": "2026-07-30",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 3379300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7148",
+  "placed_on": "2026-07-30",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 1498600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7149",
+  "placed_on": "2026-07-30",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 1495200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7150",
+  "placed_on": "2026-07-30",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 8367900,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7151",
+  "placed_on": "2026-07-31",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 5464800,
+  "discount_satang": 0,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7152",
+  "placed_on": "2026-07-31",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 9352300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7153",
+  "placed_on": "2026-07-31",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 613700,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7154",
+  "placed_on": "2026-08-01",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 7563300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7155",
+  "placed_on": "2026-08-01",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 4266100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7156",
+  "placed_on": "2026-08-01",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 4537800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7157",
+  "placed_on": "2026-08-02",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 6818900,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7158",
+  "placed_on": "2026-08-02",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 688700,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7159",
+  "placed_on": "2026-08-02",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 846300,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7160",
+  "placed_on": "2026-08-02",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 6971600,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7161",
+  "placed_on": "2026-08-02",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 5857100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7162",
+  "placed_on": "2026-08-02",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 6009700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7163",
+  "placed_on": "2026-08-03",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 4961800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7164",
+  "placed_on": "2026-08-03",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 3194200,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7165",
+  "placed_on": "2026-08-03",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 5340400,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7166",
+  "placed_on": "2026-08-03",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 4856200,
+  "discount_satang": 0,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7167",
+  "placed_on": "2026-08-04",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 9024100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7168",
+  "placed_on": "2026-08-04",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 3189800,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7169",
+  "placed_on": "2026-08-04",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 4883000,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7170",
+  "placed_on": "2026-08-05",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 2176600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7171",
+  "placed_on": "2026-08-05",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 1364900,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7172",
+  "placed_on": "2026-08-05",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 7184100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7173",
+  "placed_on": "2026-08-05",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 1102000,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7174",
+  "placed_on": "2026-08-06",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 8825400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7175",
+  "placed_on": "2026-08-06",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 338000,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7176",
+  "placed_on": "2026-08-06",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 3952500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7177",
+  "placed_on": "2026-08-06",
+  "region": null,
+  "channel": "field",
+  "amount_satang": 4842700,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7178",
+  "placed_on": "2026-08-06",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 1008400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7179",
+  "placed_on": "2026-08-06",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 886500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7180",
+  "placed_on": "2026-08-06",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 7813200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7181",
+  "placed_on": "2026-08-07",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 5914500,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7182",
+  "placed_on": "2026-08-07",
+  "region": null,
+  "channel": "partner",
+  "amount_satang": 7615800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7183",
+  "placed_on": "2026-08-07",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 1304300,
+  "discount_satang": 25000,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7184",
+  "placed_on": "2026-08-07",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 888900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7185",
+  "placed_on": "2026-08-08",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 1882900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7186",
+  "placed_on": "2026-08-08",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 8422900,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7187",
+  "placed_on": "2026-08-08",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 6581600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7188",
+  "placed_on": "2026-08-08",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 5133700,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7189",
+  "placed_on": "2026-08-08",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 6562700,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7190",
+  "placed_on": "2026-08-08",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 4961200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7191",
+  "placed_on": "2026-08-09",
+  "region": null,
+  "channel": "partner",
+  "amount_satang": 9190000,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7192",
+  "placed_on": "2026-08-09",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 6347400,
+  "discount_satang": 25000,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7193",
+  "placed_on": "2026-08-09",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 8307500,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7194",
+  "placed_on": "2026-08-09",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 4790100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7195",
+  "placed_on": "2026-08-10",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 7499100,
+  "discount_satang": 150000,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7196",
+  "placed_on": "2026-08-10",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 9395100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7197",
+  "placed_on": "2026-08-10",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 6499600,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7198",
+  "placed_on": "2026-08-10",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 4207100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7199",
+  "placed_on": "2026-08-10",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 128500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7200",
+  "placed_on": "2026-08-10",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 7142300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7201",
+  "placed_on": "2026-08-10",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 5327200,
+  "discount_satang": 25000,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7202",
+  "placed_on": "2026-08-11",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 1086800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7203",
+  "placed_on": "2026-08-11",
+  "region": "EMEA",
+  "channel": "partner",
+  "amount_satang": 5630300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7204",
+  "placed_on": "2026-08-11",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 3793800,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7205",
+  "placed_on": "2026-08-11",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 69900,
+  "discount_satang": 0,
+  "status": "cancelled"
+ },
+ {
+  "order_id": "SO-7206",
+  "placed_on": "2026-08-12",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 2081300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7207",
+  "placed_on": "2026-08-12",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 147100,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7208",
+  "placed_on": "2026-08-12",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 2864500,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7209",
+  "placed_on": "2026-08-12",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 2444500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7210",
+  "placed_on": "2026-08-13",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 6290500,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7211",
+  "placed_on": "2026-08-13",
+  "region": "AMER",
+  "channel": "partner",
+  "amount_satang": 6783700,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7212",
+  "placed_on": "2026-08-13",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 5376100,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7213",
+  "placed_on": "2026-08-13",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 6679700,
+  "discount_satang": 150000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7214",
+  "placed_on": "2026-08-13",
+  "region": "APAC",
+  "channel": "web",
+  "amount_satang": 5588300,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7215",
+  "placed_on": "2026-08-14",
+  "region": "AMER",
+  "channel": "web",
+  "amount_satang": 5977400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7216",
+  "placed_on": "2026-08-14",
+  "region": "AMER",
+  "channel": "field",
+  "amount_satang": 1741900,
+  "discount_satang": 0,
+  "status": "returned"
+ },
+ {
+  "order_id": "SO-7217",
+  "placed_on": "2026-08-14",
+  "region": "EMEA",
+  "channel": "web",
+  "amount_satang": 1350400,
+  "discount_satang": 25000,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7218",
+  "placed_on": "2026-08-15",
+  "region": "APAC",
+  "channel": "field",
+  "amount_satang": 4129600,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7219",
+  "placed_on": "2026-08-15",
+  "region": "EMEA",
+  "channel": "field",
+  "amount_satang": 310200,
+  "discount_satang": 0,
+  "status": "shipped"
+ },
+ {
+  "order_id": "SO-7220",
+  "placed_on": "2026-08-15",
+  "region": "APAC",
+  "channel": "partner",
+  "amount_satang": 9234300,
+  "discount_satang": 0,
+  "status": "shipped"
+ }
+]

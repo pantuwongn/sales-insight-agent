@@ -1,0 +1,12 @@
+{"id": "july-revenue-total", "question": "What was our net revenue in July 2026?", "member_id": "S-101"}
+{"id": "august-revenue-total", "question": "What is net revenue so far in 2026-08?", "member_id": "S-102"}
+{"id": "july-region-split", "question": "Give me the July 2026 revenue breakdown by region", "member_id": "S-103"}
+{"id": "august-region-split", "question": "What is the regional split for 2026-08?", "member_id": "S-104"}
+{"id": "apac-target-july", "question": "How is APAC tracking against target for July 2026?", "member_id": "S-201"}
+{"id": "emea-target-august", "question": "What is EMEA attainment against target in 2026-08?", "member_id": "S-202"}
+{"id": "amer-target-july", "question": "Did AMER hit its target in July 2026?", "member_id": "S-203"}
+{"id": "august-growth", "question": "How did 2026-08 revenue grow versus the previous month?", "member_id": "S-301"}
+{"id": "web-channel-july", "question": "What share of July 2026 orders came through the web channel?", "member_id": "S-401"}
+{"id": "partner-channel-august", "question": "How is the partner channel doing in 2026-08?", "member_id": "S-402"}
+{"id": "field-channel-july", "question": "What is the average order value for the field channel in July 2026?", "member_id": "S-403"}
+{"id": "apac-revenue-july", "question": "What was APAC net revenue in July 2026?", "member_id": "S-501"}
